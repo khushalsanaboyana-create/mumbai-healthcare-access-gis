@@ -1,0 +1,6 @@
+subset,pixel_count,population_sum,notes
+Total grid cells (245 x 452),110740,,Includes NoData (-99999.0)
+Valid pixels (clipped bbox),46449,14405920.00,41.94% of bbox; matches GDAL .aux.xml
+Valid pixels inside BMC wards (center-mask),39540,13383306.00,CRS EPSG:4326
+Valid pixels outside BMC wards (Thane/Navi Mumbai/etc),6909,1022614.00,Excluded by ward polygons
+Final GPKG zonal sum (_sum across 24 wards),,13383305.9592,Diff vs center-mask = -0.0408 (Float32 rounding)

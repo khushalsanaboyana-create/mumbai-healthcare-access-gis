@@ -1,0 +1,27 @@
+pair_num,id_a,id_b,name,distance_m,id_a_kept,id_b_kept,disposition,inside_mumbai_a,inside_mumbai_b,dup_status_a,dup_status_b
+1,n7663961463,n10172914429,Santrupti Hospital,0.296,True,False,Excluded id_b,True,True,Retain,Probable Duplicate
+2,n7043029973,n10172914448,Nayak Medicare - Chembur,0.382,True,False,Excluded id_b,True,True,Retain,Probable Duplicate
+3,w353812549,n10170631384,Mamta Maternity Home,0.482,True,False,Excluded id_b,True,True,Retain,Probable Duplicate
+4,w820944092,n7663961456,Nirmal Clinic,1.498,True,False,Excluded id_b,True,True,Retain,Probable Duplicate
+5,n7051668008,w353785599,Aniket Nursing Home,1.511,False,True,Excluded id_a,True,True,Probable Duplicate,Retain
+6,n7086629018,w758756974,Apex Hospital,1.677,False,True,Excluded id_a,False,False,Probable Duplicate,Retain
+7,n3761192666,w372557902,Medicity Hospital,2.001,False,True,Excluded id_a,False,False,Probable Duplicate,Retain
+8,n3532124717,n10172914421,fauziya hospital,2.248,True,False,Excluded id_b,True,True,Retain,Probable Duplicate
+9,n7663961476,n10172914445,Chandra Hospital,2.573,True,False,Excluded id_b,True,True,Retain,Probable Duplicate
+10,n7663961403,n10172914444,Chandra Maternity Hospital,2.852,True,False,Excluded id_b,True,True,Retain,Probable Duplicate
+11,n7663833104,w354802397,Radha Krishna Hospital,2.86,False,True,Excluded id_a,True,True,Probable Duplicate,Retain
+12,n9215480148,n10172914423,Bhabha Hospital,2.979,True,False,Excluded id_b,True,True,Retain,Probable Duplicate
+13,n7663961479,n10172914427,Prathamesh Hospital,3.101,True,False,Excluded id_b,True,True,Retain,Probable Duplicate
+14,n7663961444,n10172914446,Shiv Hospital,3.293,True,False,Excluded id_b,True,True,Retain,Probable Duplicate
+15,n7086532370,n13088720350,Goel Hospital,3.801,True,False,Excluded id_b,True,True,Retain,Probable Duplicate
+16,n7663961454,n10172914425,Alphine Life Solutions General Hospital,4.312,True,False,Excluded id_b,True,True,Retain,Probable Duplicate
+17,n7068429401,w358845091,Sai Jyot Hospital,4.409,False,True,Excluded id_a,False,False,Probable Duplicate,Retain
+18,n8797197801,n10172914426,Dalvi Nursing Home,4.591,True,False,Excluded id_b,True,True,Retain,Probable Duplicate
+19,n7042990849,n7066505802,L.C.Manek's Polyclinic and Nursing Home,5.022,True,False,Excluded id_b,True,True,Retain,Probable Duplicate
+20,n7663961446,n10172914447,RCF Hospital,5.202,True,False,Excluded id_b,True,True,Retain,Probable Duplicate
+21,w353191630,n12350609084,Dr Jignesh Manshibhai Gala Eye Clinic,6.739,True,False,Excluded id_b,True,True,Retain,Probable Duplicate
+22,n10657792006,w353996240,Ashwamedh Orthopaedic Hospital.,10.314,True,True,Retained (both),False,False,Retain,Retain
+23,n1855265659,w921285425,Bethany Hospital,14.105,True,True,Retained (both),False,False,Retain,Retain
+24,n7663684035,n10172728624,Om Hospital,17.676,True,True,Retained (both),False,False,Retain,Retain
+25,n7206288300,w1311520615,Dawood Multispeciality Nursing Home,19.428,True,True,Retained (both),True,True,Retain,Retain
+26,n7073949831,n13377774440,Kataria Eye Clinic,25.205,True,True,Retained (both),True,True,Retain,Retain

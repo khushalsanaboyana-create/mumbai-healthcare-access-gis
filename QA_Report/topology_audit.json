@@ -1,0 +1,59 @@
+{
+  "audit_timestamp": "2026-12-20T12:35:42",
+  "dataset": "Processed_Data/Mumbai_Ward_UTM43.gpkg",
+  "crs": "EPSG:32643",
+  "ward_count": 24,
+  "unique_gids": 24,
+  "unique_names": 24,
+  "invalid_wards": [],
+  "all_vector_layers_checked": 56,
+  "all_vector_layers_invalid_geoms": 0,
+  "all_vector_layers_null_geoms": 0,
+  "overlap_count": 1,
+  "overlaps": [
+    {
+      "ward_a": "H/E",
+      "ward_b": "K/E",
+      "area_m2_pyqgis": 4.7963112592697144e-08,
+      "centroid_x": 274797.00498963037,
+      "centroid_y": 2111465.805891561
+    }
+  ],
+  "gap_count": 3,
+  "gap_total_area_m2_pyqgis": 0.03350320691242814,
+  "prior_note_gap_area_m2": 2.2221,
+  "gap_area_discrepancy_note": "Prior execution notes report ~2.2221 m2; direct PyQGIS/OGR unaryUnion re-verification gives 0.03350321 m2. Both represent < 0.000001% of 458.28 km2.",
+  "gaps": [
+    {
+      "area_m2_pyqgis": 0.032958656549453735,
+      "vertex_count": 5,
+      "centroid_x": 273666.61486624007,
+      "centroid_y": 2116756.0313476594,
+      "touching_wards": [
+        "K/E",
+        "K/W"
+      ]
+    },
+    {
+      "area_m2_pyqgis": 0.000544525682926178,
+      "vertex_count": 9,
+      "centroid_x": 273734.43940218724,
+      "centroid_y": 2117230.021245747,
+      "touching_wards": [
+        "K/E",
+        "K/W"
+      ]
+    },
+    {
+      "area_m2_pyqgis": 2.468004822731018e-08,
+      "vertex_count": 9,
+      "centroid_x": 274816.1544552972,
+      "centroid_y": 2111482.298014488,
+      "touching_wards": [
+        "H/E",
+        "K/E"
+      ]
+    }
+  ],
+  "union_area_km2": 458.2848926221213
+}

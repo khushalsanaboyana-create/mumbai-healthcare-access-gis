@@ -1,0 +1,5 @@
+anomaly_type,id,involved_wards,area_m2_pyqgis,vertex_count,centroid_x_utm43,centroid_y_utm43,disposition
+overlap,OV-01,H/E; K/E,4.7963112593e-08,,274797.0,2111465.81,ACCEPTED LIMITATION - original boundaries preserved
+gap_hole,GAP-01,K/E; K/W,0.0329586565,5,273666.61,2116756.03,ACCEPTED LIMITATION - original boundaries preserved
+gap_hole,GAP-02,K/E; K/W,0.0005445257,9,273734.44,2117230.02,ACCEPTED LIMITATION - original boundaries preserved
+gap_hole,GAP-03,H/E; K/E,0.0000000247,9,274816.15,2111482.3,ACCEPTED LIMITATION - original boundaries preserved

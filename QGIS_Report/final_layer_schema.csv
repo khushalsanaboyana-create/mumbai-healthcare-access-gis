@@ -1,0 +1,18 @@
+position,field_name,ogr_type,width,precision,null_count,example_ME,example_A,qa_note
+1,gid,Integer,0,0,0,16,1,
+2,name,String,0,0,0,M/E,A,
+3,total_fac,Real,0,0,0,38.0,31.0,Stored as Real (integer values)
+4,hosp_count,Real,0,0,0,21.0,22.0,Stored as Real (integer values)
+5,clinic_count,Real,0,0,0,16.0,9.0,Stored as Real (integer values)
+6,other_count,Integer,0,0,0,1,0,
+7,_sum,Real,0,0,0,904480.2922973633,307236.77307510376,
+8,area_km2,Real,0,0,0,33.082,11.209,
+9,pop_density,Real,0,0,0,27340.56,27409.83,
+10,fac_10k,Real,0,0,0,0.42,1.01,
+11,hosp_10k,String,0,0,0,0.23,0.72,WARNING: Stored as String instead of Real
+12,clinic_10k,Real,0,0,0,0.18,0.29,
+13,fac_density,Real,0,0,0,1.15,2.77,
+14,access_rank,Integer,0,0,0,1,12,
+15,p500_sum,Real,0,0,0,493232.19943237305,233680.92002105713,
+16,p1000_sum,Real,0,0,0,697874.4503555298,306206.6283302307,
+17,p2000_sum,Real,0,0,0,810637.4289169312,307236.77307510376,

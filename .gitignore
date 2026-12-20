@@ -1,0 +1,30 @@
+# Large raw raster exceeding GitHub's 100 MB file size limit (488.8 MB).
+# Download directly from WorldPop: https://www.worldpop.org/
+# (The clipped Mumbai raster Raw_Data/Mumbai_2020_population.tif is ~444 KB and is tracked.)
+Raw_Data/ind_ppp_2020_UNadj_constrained.tif
+
+# Local QGIS / PyQGIS cache files
+symbology-style.db
+*.qgz~
+*.qgs~
+*.qgd
+
+# SQLite / GeoPackage temporary journal & lock files
+*.gpkg-wal
+*.gpkg-shm
+*.gpkg-journal
+*.tmp
+*.lock
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

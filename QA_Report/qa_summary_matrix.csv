@@ -1,0 +1,28 @@
+Check ID,Dataset,Validation Method,Expected Result,Actual Result,Status,Corrective Action,Evidence
+QA-01,All 55 .gpkg files,GDAL/OGR SRS inspection,Projected metric CRS EPSG:32643,All 55 use EPSG:32643,PASS,None required,Processed_Data/*.gpkg
+QA-02,WorldPop GeoTIFFs (x2),GDAL SRS & pixel size audit,Retained in EPSG:4326,"Both EPSG:4326, px 0.00083333 deg",PASS,None required,Raw_Data/*.tif
+QA-03,BMC_admin_wards.geojson,OGR CRS inspection,Source CRS EPSG:4326,"EPSG:4326, 24 MultiPolygons",PASS,Reprojected to Mumbai_Ward_UTM43.gpkg,Raw_Data/BMC_admin_wards.geojson
+QA-04,All 56 vector layers,OGR IsValid() & PyQGIS isGeosValid(),0 invalid or null geometries,"0 invalid, 0 null",PASS,None required,topology_audit.json
+QA-05,Mumbai_Ward_UTM43.gpkg,Pairwise intersection area > 0,0 overlaps,1 overlap (H/E-K/E): 4.7963e-8 m2,ACCEPTED LIMITATION,Original boundaries preserved,topology_audit.csv
+QA-06,Mumbai_Ward_UTM43.gpkg,unaryUnion interior ring extraction,0 gaps,"3 holes, 0.03350321 m2 (prior note ~2.2221 m2)",WARNING,Preserve boundaries; document discrepancy,topology_audit.csv
+QA-07,Mumbai_Ward_UTM43.gpkg,Unique ward IDs,"24 wards, 24 gid, 24 name","24 wards, 24 unique gid, 24 unique name",PASS,None required,ward_verification_table.csv
+QA-08,Mumbai_Layer_Merged -> Healthcare_Unique_OSM,Duplicate full_id count,Remove exact duplicate OSM IDs,"3,101 -> 2,204 (897 removed)",PASS,None required,layer_metadata_report.csv
+QA-09,Healthcare_Unique_OSM -> healthcare_human,Record-diff check,Exclude veterinary facilities,"3 excluded (n11691635521, n14100306507, n2370228416)",PASS,Excluded from human analysis,Data_Quality_Assurance_Report.md
+QA-10,Healthcare_Unique_OSM -> healthcare_human,facility_type diff audit,Document reclassifications,"2 Review -> Hospital (n7045255055, n7207893889)",PASS,Documented explicitly,Data_Quality_Assurance_Report.md
+QA-11,Healthcare_Duplicate_Audit & Cleaned,Verify excluded vs retained pairs,50 m threshold manual review,"26 pairs: 21 excluded (<=6.739 m), 5 retained (10.314-25.205 m)",PASS,"Verified 2,201 - 21 = 2,180",duplicate_audit_26_pairs.csv
+QA-12,Mumbai_Healthcare_Inside.gpkg,Spatial clip + class reconciliation,"Mutually exclusive sum = 1,401","920 + 457 + 22 + 2 = 1,401 (0 overlap)",PASS,None required,ward_verification_table.csv
+QA-13,Mumbai_Unresolved.gpkg,Tag & source inspection,Audit unresolved records,"2 Review, 16 gate nodes, 6 blank nodes",ACCEPTED LIMITATION,Retained for audit; noted in buffers,unresolved_and_anomalies.csv
+QA-14,Mumbai_Healthcare_Inside.gpkg,Semantic name scan,No non-healthcare OSM tags,3 Cruelty Free Cosmetics nodes found,WARNING,Flagged without modifying data,unresolved_and_anomalies.csv
+QA-15,Mumbai_Healthcare_Inside.gpkg,Missing name audit,Quantify unnamed records,"53 blank (30 Unnamed Facility, 23 recovered)",ACCEPTED LIMITATION,Documented; counts unaffected,Data_Dictionary.md
+QA-16,Mumbai_Healthcare_access & Buffers,2 km buffer & unresolved check,Mitigate edge effects,"1,504 total (+103); all 24 unresolved inside buffers",WARNING,Flagged misleading copy-pasted note on Maps 03/04,Data_Quality_Assurance_Report.md
+QA-17,Mumbai_Final_Healthcare_Analysis.gpkg,Null count across 17 fields,0 nulls,0 nulls across 24 x 17 cells,PASS,None required,final_layer_schema.csv
+QA-18,Mumbai_Final_Healthcare_Analysis.gpkg,Schema data type audit,Numeric indicators typed numeric,hosp_10k stored as String; counts as Real,WARNING,Fix schema typing in v2,final_layer_schema.csv
+QA-19,Mumbai_Final_Healthcare_Analysis.gpkg,Recompute formulas vs stored,0 discrepancies within rounding,0 discrepancies,PASS,None required,ward_verification_table.csv
+QA-20,Mumbai_Final_Healthcare_Analysis.gpkg,Independent PIP recount,Exact match to stored counts,0 mismatches across 24 wards,PASS,None required,ward_verification_table.csv
+QA-21,Final GPKG vs Ward_pop_Coverage_*,Join verification on gid,24/24 exact matches,0 mismatches for p500/p1000/p2000_sum,PASS,Replaced empty manual joins,ward_verification_table.csv
+QA-22,Mumbai_Final_Healthcare_Analysis.gpkg,Monotonicity & bounds check,p500 <= p1000 <= p2000 <= _sum,0 violations across 24 wards,PASS,None required,ward_verification_table.csv
+QA-23,Mumbai_2020_population.tif vs _sum,Raster sum reconciliation,Zonal sum matches center-mask,"13,383,305.96 vs 13,383,306.00 (diff -0.04)",PASS,"Bbox includes 1,022,614 outside BMC",raster_population_check.csv
+QA-24,"Ward_Analysis_{500M,1km,2km}.gpkg",Row count audit,Confirm failed manual join trail,All 3 empty (n = 0),ACCEPTED LIMITATION,Superseded by gid join,layer_metadata_report.csv
+QA-25,Maps/Map_01..Map_04 (PDF),Visual & 150 dpi zoomed QA,"Clear titles, units, labels, notes","Label shifts on Maps 03/04, contrast, units, notes",WARNING,Documented cartographic revisions,QGIS_Report/Map_Previews/
+QA-26,"Scripts, .qgz, raw OSM",Artifact presence check,Source scripts & .qgz archived,"Original .qgz, .py, raw OSM missing",NOT VERIFIED,Documented; add when available,Project_File_Inventory.md
+QA-27,Real-world facility verification,Field/registry comparison,Ground-truth accuracy,Not performed (desk-based study),NOT VERIFIED,Disclosed explicitly,Project_Report.md
